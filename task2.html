@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster Pro | 9-Day Challenge</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="task2.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+    
+    <!-- Header with Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-code"></i>
+                    <h1>TaskMaster<span>Pro</span></h1>
+                </div>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <!-- Navigation Menu -->
+                <ul class="nav-menu">
+                    <li class="nav-item active">
+                        <a href="#home">
+                            <i class="fas fa-home"></i>
+                            <span>Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact">
+                            <i class="fas fa-envelope"></i>
+                            <span>Contact</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#todo">
+                            <i class="fas fa-tasks"></i>
+                            <span>To-Do</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-title">9-Day Web Development Challenge</h2>
+                    <p class="hero-subtitle">Master HTML, CSS & JavaScript with hands-on projects</p>
+                    <div class="progress-tracker">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 22%;"></div>
+                        </div>
+                        <p class="progress-text">Day 2: Form Validation & DOM Manipulation</p>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i> Start Challenge
+                        </a>
+                        <a href="#todo" class="btn btn-secondary">
+                            <i class="fas fa-play-circle"></i> View Tasks
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-envelope"></i>
+                        Contact Form
+                    </h2>
+                    <p class="section-subtitle">Task 1 & 2: Build forms with validation</p>
+                </div>
+                
+                <div class="grid-container">
+                    <div class="card form-card">
+                        <h3>Send us a Message</h3>
+                        <form id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="name">
+                                    <i class="fas fa-user"></i>
+                                    Full Name *
+                                </label>
+                                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                                <span class="error-message" id="nameError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">
+                                    <i class="fas fa-envelope"></i>
+                                    Email Address *
+                                </label>
+                                <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">
+                                    <i class="fas fa-tag"></i>
+                                    Subject
+                                </label>
+                                <select id="subject" name="subject">
+                                    <option value="">Select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">
+                                    <i class="fas fa-comment-dots"></i>
+                                    Your Message *
+                                </label>
+                                <textarea id="message" name="message" rows="5" placeholder="Type your message here..." required></textarea>
+                                <span class="error-message" id="messageError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="newsletter" name="newsletter">
+                                    <label for="newsletter">Subscribe to newsletter</label>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-paper-plane"></i>
+                                Send Message
+                            </button>
+                            
+                            <div class="form-feedback" id="formFeedback"></div>
+                        </form>
+                    </div>
+                    
+                    <div class="card info-card">
+                        <h3>Form Features</h3>
+                        <ul class="features-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Real-time validation</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Required field checking</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Email format validation</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Instant feedback</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Responsive design</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="validation-example">
+                            <h4>Validation Rules:</h4>
+                            <p><i class="fas fa-asterisk"></i> Required fields marked with *</p>
+                            <p><i class="fas fa-at"></i> Email must be valid format</p>
+                            <p><i class="fas fa-font"></i> Name must be at least 2 characters</p>
+                            <p><i class="fas fa-align-left"></i> Message minimum 10 characters</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- To-Do List Section -->
+        <section id="todo" class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-tasks"></i>
+                        Dynamic To-Do List
+                    </h2>
+                    <p class="section-subtitle">Task 4: DOM manipulation with JavaScript</p>
+                </div>
+                
+                <div class="grid-container">
+                    <div class="card todo-card">
+                        <div class="todo-header">
+                            <h3>Today's Tasks</h3>
+                            <div class="todo-stats">
+                                <span id="totalTasks">0</span> total
+                                <span id="completedTasks">0</span> done
+                            </div>
+                        </div>
+                        
+                        <div class="todo-input-group">
+                            <input type="text" id="taskInput" placeholder="Add a new task...">
+                            <select id="taskCategory">
+                                <option value="work">Work</option>
+                                <option value="personal">Personal</option>
+                                <option value="shopping">Shopping</option>
+                                <option value="learning">Learning</option>
+                            </select>
+                            <button id="addTaskBtn" class="btn btn-success">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                        
+                        <div class="todo-filters">
+                            <button class="filter-btn active" data-filter="all">All</button>
+                            <button class="filter-btn" data-filter="pending">Pending</button>
+                            <button class="filter-btn" data-filter="completed">Completed</button>
+                            <button class="filter-btn" data-filter="work">
+                                <i class="fas fa-briefcase"></i> Work
+                            </button>
+                        </div>
+                        
+                        <div class="todo-list-container">
+                            <ul id="taskList" class="todo-list">
+                                <!-- Tasks will be added here dynamically -->
+                            </ul>
+                            <div class="empty-state" id="emptyState">
+                                <i class="fas fa-clipboard-list"></i>
+                                <h4>No tasks yet</h4>
+                                <p>Add your first task to get started!</p>
+                            </div>
+                        </div>
+                        
+                        <div class="todo-actions">
+                            <button id="clearCompletedBtn" class="btn btn-outline">
+                                <i class="fas fa-trash"></i> Clear Completed
+                            </button>
+                            <button id="markAllBtn" class="btn btn-outline">
+                                <i class="fas fa-check-double"></i> Mark All Complete
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="card info-card">
+                        <h3>How to Use</h3>
+                        <ul class="features-list">
+                            <li>
+                                <i class="fas fa-plus-circle"></i>
+                                <span>Type task and click Add</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Click checkbox to mark complete</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-trash"></i>
+                                <span>Click trash icon to remove task</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-filter"></i>
+                                <span>Use filters to view specific tasks</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-sync"></i>
+                                <span>Tasks save automatically</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="validation-example">
+                            <h4>Tips:</h4>
+                            <p><i class="fas fa-keyboard"></i> Press Enter to add task</p>
+                            <p><i class="fas fa-category"></i> Use categories to organize</p>
+                            <p><i class="fas fa-check-double"></i> Mark all complete at once</p>
+                            <p><i class="fas fa-broom"></i> Clear completed tasks easily</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TaskMaster Pro</h3>
+                    <p>9-Day Web Development Challenge</p>
+                    <p>Master HTML, CSS & JavaScript through practical projects</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Tasks Completed</h4>
+                    <ul class="task-list">
+                        <li><i class="fas fa-check"></i> Contact Form</li>
+                        <li><i class="fas fa-check"></i> Form Validation</li>
+                        <li><i class="fas fa-check"></i> Responsive Layout</li>
+                        <li><i class="fas fa-check"></i> Dynamic To-Do List</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Technologies Used</h4>
+                    <div class="tech-badges">
+                        <span class="badge html">HTML5</span>
+                        <span class="badge css">CSS3</span>
+                        <span class="badge js">JavaScript</span>
+                        <span class="badge flexbox">Flexbox</span>
+                        <span class="badge grid">CSS Grid</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 TaskMaster Pro Challenge. All rights reserved.</p>
+                <p>Day 2: Form Validation & DOM Manipulation</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-check-circle"></i> Success!</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Your message has been sent successfully!</p>
+                <p>We'll get back to you within 24 hours.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="modalOkBtn">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="task2.js"></script>
+</body>
+</html>
